@@ -1,0 +1,17 @@
+{
+  "name": "ali-agent-skills",
+  "owner": {
+    "name": "aliiftikhar"
+  },
+  "metadata": {
+    "description": "Ali's personal agent skills for Claude Code and Codex."
+  },
+  "plugins": [
+    {
+      "name": "ali-skills",
+      "source": "./",
+      "description": "Small personal agent skills. sa: give a short, direct answer when asked with /sa.",
+      "category": "productivity"
+    }
+  ]
+}

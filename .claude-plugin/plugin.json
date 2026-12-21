@@ -1,0 +1,11 @@
+{
+  "name": "ali-skills",
+  "version": "1.0.0",
+  "description": "Small personal agent skills. sa: give a short, direct answer when asked with /sa.",
+  "author": {
+    "name": "aliiftikhar"
+  },
+  "homepage": "https://github.com/aliiftikhar/ali-agent-skills",
+  "repository": "https://github.com/aliiftikhar/ali-agent-skills",
+  "keywords": ["skills", "short-answer"]
+}
